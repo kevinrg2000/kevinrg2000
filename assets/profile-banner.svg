@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+<title id="title">Kevin Romero — Senior Full-Stack Engineer</title>
+<desc id="desc">Engineering software for real-world products.</desc>
+<rect x="1" y="1" width="1198" height="308" rx="24" fill="#101b2b" stroke="#35445a" stroke-width="2"/>
+<rect x="49" y="47" width="49" height="5" rx="2.5" fill="#4edbc4"/>
+<text x="50" y="86" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="18" letter-spacing="4" fill="#a1b3c8">SOFTWARE ENGINEERING  /  COLOMBIA</text>
+<text x="48" y="161" font-family="Arial,Helvetica,sans-serif" font-size="64" font-weight="700" letter-spacing="-2" fill="#f1f5f9">Kevin Romero</text>
+<text x="52" y="207" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="600" fill="#4edbc4">Senior Full-Stack Engineer</text>
+<text x="52" y="257" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#bccbdd">Building reliable software, from idea to production.</text>
+<path d="M838 54H1125V255H838Z M838 121H1125 M838 188H1125 M934 54V255 M1030 54V255" fill="none" stroke="#35445a" stroke-width="1" opacity=".65"/>
+<path d="M872 84H939L968 121H1030L1060 151H1110M872 225H939L968 188H1030L1060 151" fill="none" stroke="#4edbc4" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="872" cy="84" r="6" fill="#4edbc4"/><circle cx="872" cy="225" r="6" fill="#4edbc4"/>
+<circle cx="1060" cy="151" r="12" fill="#101b2b" stroke="#4edbc4" stroke-width="3"/>
+<circle cx="1110" cy="151" r="6" fill="#4edbc4"/>
+<rect x="947" y="100" width="43" height="43" rx="8" fill="#101b2b" stroke="#7891ad" stroke-width="2"/>
+<rect x="947" y="167" width="43" height="43" rx="8" fill="#101b2b" stroke="#7891ad" stroke-width="2"/>
+<path d="M960 113L954 121L960 129M977 113L983 121L977 129M960 180L954 188L960 196M977 180L983 188L977 196" fill="none" stroke="#d7e4f1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
