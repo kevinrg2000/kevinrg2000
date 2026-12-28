@@ -32,7 +32,7 @@ My focus is on building software that is useful, maintainable and reliable.
 | Project | Overview |
 | :--- | :--- |
 | [Butterfly — frontend](https://github.com/kevinrg2000/Butterfly-fronted) · [backend](https://github.com/kevinrg2000/Butterfly-backend) | React and Vite interface with an Express, MongoDB and Socket.IO backend. |
-| [LiteThinking — frontend](https://github.com/kevinrg2000/LiteThinking-frontend) · [backend](https://github.com/kevinrg2000/LiteThinking-backend) | Full-stack implementation using React, Node.js and real-time communication. |
+| [LiteThinking — backend](https://github.com/kevinrg2000/LiteThinking-backend) | Node.js and Express backend with MongoDB (Mongoose) and Socket.IO. |
 | [SuperPagos — frontend](https://github.com/kevinrg2000/SuperPagos-frontend) | React/Vite application with Tailwind CSS, Axios and MVC-style organization. |
 
 ## Engineering principles
